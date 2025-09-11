@@ -435,11 +435,11 @@ const BookrideScreen = ({ route, navigation }) => {
           <View style={styles.dateTimeContainer}>
             <View style={styles.dateTimeItem}>
               <Text style={styles.dateTimeLabel}>📅 Date</Text>
-              <Text style={styles.dateTimeValue}>{formatDate(ride.date)}</Text>
+              <Text style={styles.dateTimeValue}>{formatDate(ride.rideDate)}</Text>
             </View>
             <View style={styles.dateTimeItem}>
               <Text style={styles.dateTimeLabel}>⏰ Time</Text>
-              <Text style={styles.dateTimeValue}>{formatTime(ride.time)}</Text>
+              <Text style={styles.dateTimeValue}>{formatTime(ride.rideTime)}</Text>
             </View>
           </View>
         </View>
